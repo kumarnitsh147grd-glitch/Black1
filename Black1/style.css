@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.heading{
+    text-align: center;
+    padding: 20px;
+    font-size: 60px;
+    font-weight: 800;
+    text-shadow: 3px 3px 5px rgba(255, 255, 255, 0.5);
+}
+
+.square-box{
+    width: 600px;
+    height: 600px;
+    margin: 40px auto;
+    background-color: rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+    opacity: 20px;
+}
+
+.carousel-item img{
+    height: 560px;
+    object-fit: cover;
+}
+
+.carousel-item{
+    position: relative;
+}
+
+.carousel-caption{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    bottom: auto;
+    right: auto;
+    width: 70%;
+    text-align: center;
+    /* background: rgba(0, 0, 0, 0.6); */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.para{
+    font-size: 20px;
+    margin: 0;
+}
+
+.first-black,
+.second-black,
+.third-black,
+.fourth-black,
+.fifth-black,
+.sixth-black,
+.seventh-black,
+.eight-black,
+.nine-black,
+.ten-black{
+    background: #fff;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.first-black{ color: #ff0000; }
+.second-black{ color: #1cb01c; }
+.third-black{ color: #ffff00; }
+.fourth-black{ color: #ffa500; }
+.fifth-black{ color: #ffc0cb; }
+.sixth-black{ color: #00ffff; }
+.seventh-black{ color: #ee82ee; }
+.eight-black{ color: #00ff00; }
+.nine-black{ color: #ffd700; }
+.ten-black{ color: #87ceeb; }
